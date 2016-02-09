@@ -1,6 +1,5 @@
 Welcome to the WASP wiki!
 
-
 SoCs:
 * Arduino
 ** https://www.arduino.cc/
@@ -8,6 +7,7 @@ SoCs:
 ** https://www.raspberrypi.org/
 * Trinket
 ** https://trinket.io/
+** Or possibly https://www.adafruit.com/product/1501
 * Cypress PSoC
 ** http://www.cypress.com/products/32-bit-arm-cortex-m-psoc
 
